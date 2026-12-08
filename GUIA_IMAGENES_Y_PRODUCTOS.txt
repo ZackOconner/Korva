@@ -1,0 +1,26 @@
+KORVA - GUÍA RÁPIDA PARA EDITAR EL CATÁLOGO
+
+CATÁLOGO ACTUAL
+- 8 categorías, 3 productos por categoría (24 en total).
+- Los productos se administran en assets/js/catalog-data.js.
+- Cada producto tiene id, name, category, type, price, description e images.
+
+CÓMO CAMBIAR LAS FOTOGRAFÍAS
+1. Dentro de assets crea la carpeta images.
+2. Crea una carpeta por categoría: playeras, pants, tenis, calcetas, toallas, mochilas, gorras y termos.
+3. Guarda tres archivos por producto, por ejemplo: motion-dry-1.jpg, motion-dry-2.jpg y motion-dry-3.jpg.
+4. En catalog-data.js localiza el producto por su nombre y reemplaza las tres direcciones del arreglo images por rutas locales, por ejemplo:
+   "assets/images/playeras/motion-dry-1.jpg"
+   "assets/images/playeras/motion-dry-2.jpg"
+   "assets/images/playeras/motion-dry-3.jpg"
+5. Guarda el archivo y actualiza el navegador con Ctrl + F5.
+
+CÓMO CAMBIAR LA INFORMACIÓN
+- En el mismo objeto del producto modifica name, price y description.
+- Las características aparecen en assets/js/product-page.js dentro de featureLabels.
+- Los campos muestran inicialmente “Por definir” para que puedas sustituirlos cuando tengas la información real.
+
+IMPORTANTE
+- No necesitas phpMyAdmin para subir imágenes. Colócalas en las carpetas del proyecto desde Visual Studio Code o el Explorador de Windows.
+- Mantén las rutas relativas desde la carpeta raíz KORVA_Tienda.
+- Conserva los identificadores id únicos para que los enlaces y el carrito sigan funcionando.
